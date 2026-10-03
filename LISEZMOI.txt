@@ -1,0 +1,122 @@
+CA TECHNOLOGY — Site vitrine v8 (multi-pages + boutique intégrée)
+==============================================================
+
+PAGES
+  index.html ............ Accueil (hero, services, bandeau produits, FAQ)
+  services.html ......... 8 services + tarifs + bouton « Voir catalogue & prix »
+  catalogue.html ........ Tarifs par service (?id=service-01)
+                          → le service 01 affiche la BOUTIQUE produits
+  catalogue-01..08.html .. Copies statiques (catalogue-01 = boutique produits)
+  a-propos.html ......... Christian ADIKPETO, valeurs, méthode
+  realisations.html ..... 3 applications réalisées
+  devis.html ............ Devis express (envoi WhatsApp)
+  contact.html .......... Contact, WhatsApp, téléphone, plan, FAQ
+
+OÙ SONT LES PRODUITS
+  Services → carte 01 « Vente & accessoires informatiques »
+  → bouton « Voir catalogue & prix » → catalogue.html?id=service-01
+  Page affiche : grande image du service, puis la BOUTIQUE
+  (25 catégories, 49 cartes, 176 photos), puis un bouton de contact.
+  Cartes carrées en relief 3D : au survol la carte S'AGRANDIT (pas de penché).
+  Bouton « Demander » : la photo du produit accompagne le message WhatsApp
+  (partage natif sur mobile, photo copiée à coller sur PC, sinon photo
+  téléchargée à joindre).
+
+PAGE D'ÉDITION
+  La page d'édition n'est pas incluse dans cette archive publique.
+  Pour actualiser les produits, modifiez localement assets/produits-data.js
+  avant de republier le site. Les demandes restent envoyées sur WhatsApp.
+
+UNE CARTE PAR PRODUIT
+  Les 176 photos sont regroupées en cartes. La photo en haut, les détails
+  et le prix indicatif en bas, et un badge « N photos » quand la carte contient
+  plusieurs photos.
+  Cliquer sur la photo ouvre la visionneuse : toutes les photos de la carte
+  avec les flèches ‹ ›, les flèches du clavier, les vignettes et le compteur
+  « Photo 2 / 4 ». Échap ferme.
+
+  ► RÈGLE DES SOUS-DOSSIERS (depuis la v8)
+    Dans assets/produits/<categorie>/, UN SOUS-DOSSIER = UNE SEULE CARTE.
+      assets/produits/hub-usb/01/photo1.jpg
+      assets/produits/hub-usb/01/photo2.jpg   -> 1 carte "Hubs USB"
+      assets/produits/hub-usb/photo-isolee.jpg -> 1 carte d'1 photo
+    - Un dossier nommé 01, 02, ... affiche le nom du DOSSIER PRINCIPAL
+      (la catégorie), en attendant le vrai nom du produit.
+    - Un dossier nommé avec des lettres (ex. "Hub 4 ports") devient
+      directement le nom du produit sur la carte.
+    - Les photos restées à la racine de la catégorie deviennent chacune
+      une carte d'une photo.
+    Créez vos sous-dossiers, puis dites-le : la boutique est régénérée
+    automatiquement, aucune photo n'est perdue ni déplacée.
+    Les 14 catégories ci-dessous restent sur une seule carte tant qu'aucun
+    sous-dossier n'y est créé.
+
+  55 photos ont été SUPPRIMÉES volontairement (inutiles) : 8 clés USB,
+  hub-usb-04, support-de-pc-02, tapis-de-souris-06 et 44 ordinateurs.
+  Total actuel : 176 photos.
+
+  Rangées en sous-dossiers (1 carte par dossier, nom de la catégorie) :
+    Clés USB : 12 dossiers (01-12), 19 photos
+    Hubs USB : 4 dossiers (01-04), 13 photos
+    Disques SSD : 2 dossiers (01, 02), 19 photos
+    Supports PC : 2 dossiers (01, 02), 6 photos
+    Tapis de souris : 2 dossiers (01, 02), 10 photos
+    Ordinateurs : 7 dossiers renumérotés 01-07 (2 à 5 photos), triés par
+      l'utilisateur. 44 photos supprimées volontairement au total.
+
+  Catégories encore sur une seule carte (aucun sous-dossier créé) :
+    Couvertures de clavier (10), Souris (9), Boîtiers PC (9),
+    Barrettes RAM (8), Caddy HDD (7), Pâtes thermiques (7),
+    Disques durs HDD (6), Testeurs RJ45 (5), Prises RJ45 (5),
+    Aspirateur/Nettoyeur Clavier (4), Adaptateurs NVMe-SATA (4),
+    Adaptateurs HDMI-VGA (3), Adaptateurs OTG (3), Boîtiers NVMe USB (1)
+
+  Les 5 autres catégories gardent plusieurs cartes (9 cartes) :
+    Ordinateurs (7), Connecteurs RJ45 (2),
+    Adaptateurs USB-RJ45, Protèges-écran, Embouts RJ45, Puces Bluetooth.
+    → À ranger en sous-dossiers pour obtenir une carte par produit.
+
+  Pied de page : liens rapides réparés (vraies pages + catalogue par service).
+  Accueil : bandeau produits réparé (nouveaux chemins), boutons Devis et
+  Services reliés, et les liens catalogue.html?id=service-01#cat-xxx
+  ouvrent la boutique déjà filtrée sur la catégorie.
+
+RECHERCHE DANS LA BOUTIQUE
+  - Champ de recherche : filtre les produits (ex. « RAM », « RJ45 », « SSD »)
+  - Puces : filtrent par famille de produits
+  - Bouton « Réduire » : limite l'affichage à 24 produits, « Tout voir » rétablit
+  - Message d'aide si aucun produit ne correspond
+
+NOUVEAUTÉS V8
+  ✅ 1 carte par produit, regroupée par sous-dossiers (assets/produits)
+  ✅ Visionneuse par carte : flèches, vignettes, compteur, clavier ←/→/Échap
+  ✅ Prix indicatifs affichés en bas de chaque carte
+  ✅ 176 photos optimisées (JPEG 900px) dans assets/produits/
+  ✅ Bouton « Demander » (WhatsApp pré-rempli) sur chaque carte
+  ✅ Horaires : Lun–Sam 08h–19h, Dimanche 10h–16h (badge Ouvert/Fermé)
+  ✅ Mode sombre, partage natif, PWA, données structurées Google
+
+UTILISATION
+  Double-cliquez sur index.html, puis Services → carte 01 → Voir catalogue
+  & prix. Internet uniquement pour les polices Google et les liens WhatsApp.
+
+PUBLIER
+  Déposez le dossier sur Netlify Drop, GitHub Pages ou votre hébergeur.
+  Remplacez « assets/og-image.jpg » par l'URL complète après publication.
+
+À COMPLÉTER AVANT PUBLICATION
+  - Prix réels des produits (actuellement fourchettes indicatives par catégorie)
+  - Vrais noms des 22 dossiers numérotés (actuellement le nom de la catégorie)
+  - Ordinateurs : dossiers 01-07 validés par l'utilisateur,
+    puis créer les sous-dossiers des 5 catégories restantes (OTG,
+    Connecteurs RJ45, USB-RJ45, Protèges-écran, Embouts RJ45, Puces Bluetooth)
+  - Témoignages clients réels (2-3 retours avec photo)
+  - Page mentions légales + politique de confidentialité
+  - URL absolue de l'image de partage (og:image)
+
+VERSION PUBLIQUE
+  Styles communs : assets/site.css ; styles propres aux pages : assets/page-*.css.
+  Série conservée : assets/service-01.webp à service-08.webp (plus nette).
+  Les prix utilisent FCFA ; les photos des cartes produits se chargent à la demande.
+  Le bouton d’appel compose +229 01 43 52 43 57 à côté de WhatsApp.
+  page-edition.html et __test__edition.html sont exclus de ce ZIP public.
