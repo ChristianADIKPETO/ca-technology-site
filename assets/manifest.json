@@ -1,0 +1,15 @@
+{
+  "name": "CA Technology",
+  "short_name": "CA Tech",
+  "description": "Technicien informatique à Cotonou — maintenance, dépannage, solutions numériques.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0a2352",
+  "theme_color": "#0a2352",
+  "lang": "fr",
+  "icons": [
+    { "src": "favicon-48.png",       "sizes": "48x48",   "type": "image/png" },
+    { "src": "favicon-32.png",       "sizes": "32x32",   "type": "image/png" },
+    { "src": "apple-touch-icon.png", "sizes": "180x180", "type": "image/png", "purpose": "any" }
+  ]
+}
