@@ -2,7 +2,7 @@
    Une seule source de verite : la page d'edition ecrit ce fichier,
    la boutique l'affiche. Ne pas dupliquer les donnees ailleurs. */
 (function(){
-  var WA = '2290155576834';
+  var WA = '2290167463864';
 
   function esc(s){
     return String(s == null ? '' : s)
