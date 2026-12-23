@@ -1,0 +1,96 @@
+/* CA Technology — animations inspirées d'Animate UI, en vanilla CSS.
+   Aucune dépendance. Pour retirer : supprimer ce fichier, animations.js
+   et les 2 lignes qui les chargent dans les pages HTML. */
+:root{
+  --ca-spring:cubic-bezier(.34,1.56,.64,1);      /* ressort doux, esprit Motion */
+  --ca-out:cubic-bezier(.22,1,.36,1);
+  --ca-blue:#0070d0; --ca-navy:#042048; --ca-accent:#00a0f0;
+}
+
+/* --- Entrée de page douce --- */
+@keyframes ca-page-in{from{opacity:0}to{opacity:1}}
+body{animation:ca-page-in .45s var(--ca-out) both}
+
+/* --- Boutons : micro-animations spring + ripple (JS) --- */
+.button,.nav-cta,.service-cta,.service-catalog-btn,.theme-btn,.share-btn,
+button[type="submit"],a[class*="btn"]{
+  position:relative;overflow:hidden;
+  transition:transform .35s var(--ca-spring),box-shadow .35s var(--ca-out),filter .25s ease;
+  will-change:transform;
+}
+.button:hover,.nav-cta:hover,.service-cta:hover,.service-catalog-btn:hover,
+button[type="submit"]:hover{transform:translateY(-2px) scale(1.02);filter:brightness(1.05)}
+.button:active,.nav-cta:active,.service-cta:active,button:active{transform:scale(.96)}
+.ca-ripple{position:absolute;border-radius:50%;pointer-events:none;
+  background:rgba(255,255,255,.45);transform:scale(0);
+  animation:ca-ripple .6s var(--ca-out) forwards}
+@keyframes ca-ripple{to{transform:scale(2.6);opacity:0}}
+
+/* --- Liens de navigation : soulignement glissant --- */
+nav a,.mobile-nav a{position:relative}
+nav a::after,.mobile-nav a::after{content:"";position:absolute;left:0;bottom:-3px;
+  height:2px;width:100%;background:var(--ca-accent);border-radius:2px;
+  transform:scaleX(0);transform-origin:right;transition:transform .4s var(--ca-out)}
+nav a:hover::after,.mobile-nav a:hover::after{transform:scaleX(1);transform-origin:left}
+
+/* --- Cartes : apparition en cascade au scroll + survol vivant ---
+   .reveal existe déjà dans le site ; on ajoute le décalage en cascade
+   via --ca-i posé par animations.js, et un survol plus doux. */
+.reveal{transition-delay:calc(var(--ca-i,0)*70ms)}
+.service-card,.why-card,.work-card,.value-card,.contact-card,.pr-card,.trust-item{
+  transition:transform .45s var(--ca-spring),box-shadow .45s var(--ca-out)}
+.service-card:hover,.why-card:hover,.work-card:hover,.value-card:hover,
+.contact-card:hover,.pr-card:hover{transform:translateY(-6px);
+  box-shadow:0 18px 40px -18px rgba(4,32,72,.35)}
+.service-card img,.pr-card img,.work-card img{transition:transform .6s var(--ca-out)}
+.service-card:hover img,.pr-card:hover img,.work-card:hover img{transform:scale(1.05)}
+
+/* --- Icônes : micro-animation au survol de la carte --- */
+.icon,.cl-icon{transition:transform .45s var(--ca-spring)}
+.service-card:hover .icon,.why-card:hover .icon,.trust-item:hover .icon,
+.contact-card:hover .cl-icon{transform:scale(1.15) rotate(-4deg)}
+
+/* --- Hero : fond dégradé très subtil animé (sobre, professionnel) --- */
+.hero{position:relative;isolation:isolate}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
+  background:linear-gradient(120deg,rgba(0,112,208,.07),transparent 40%,
+    rgba(0,160,240,.06) 65%,transparent);
+  background-size:220% 220%;animation:ca-hero-drift 16s ease-in-out infinite alternate}
+@keyframes ca-hero-drift{from{background-position:0% 40%}to{background-position:100% 60%}}
+
+/* --- FAQ : ouverture fluide (details/summary + hauteur animée par JS) --- */
+.faq details,.faq-list details{transition:background .3s ease}
+.faq summary,.faq-list summary{cursor:pointer;list-style:none}
+.faq summary::-webkit-details-marker,.faq-list summary::-webkit-details-marker{display:none}
+.ca-faq-body{overflow:hidden;transition:height .45s var(--ca-out),opacity .35s ease}
+.faq summary .ca-chev,.faq-list summary .ca-chev{display:inline-block;margin-left:.4em;
+  transition:transform .4s var(--ca-spring)}
+details[open] summary .ca-chev{transform:rotate(180deg)}
+
+/* --- Chiffres glissants (compteurs animés par JS) --- */
+.ca-count{display:inline-block;font-variant-numeric:tabular-nums}
+
+/* --- Bouton WhatsApp flottant : pulsation discrète --- */
+.whatsapp-float{animation:ca-wa-pulse 3.2s ease-in-out infinite}
+@keyframes ca-wa-pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.06)}}
+
+/* --- Toast panier / confirmation (window.caToast) --- */
+.ca-toast{position:fixed;left:50%;bottom:24px;z-index:9999;max-width:90vw;
+  transform:translate(-50%,80px);opacity:0;pointer-events:none;
+  background:var(--ca-navy);color:#fff;padding:.8rem 1.2rem;border-radius:14px;
+  font:600 .95rem/1.35 Manrope,system-ui,sans-serif;
+  box-shadow:0 16px 40px -12px rgba(4,32,72,.5);
+  transition:transform .5s var(--ca-spring),opacity .35s ease}
+.ca-toast.show{transform:translate(-50%,0);opacity:1}
+
+/* --- Modales existantes : entrée en ressort --- */
+.svc-modal-box,.pr-modal-card{animation:ca-pop .45s var(--ca-spring) both}
+@keyframes ca-pop{from{opacity:0;transform:translateY(24px) scale(.96)}
+  to{opacity:1;transform:none}}
+
+/* --- Respect de prefers-reduced-motion --- */
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;
+    transition-duration:.01ms!important;scroll-behavior:auto!important}
+  .reveal{opacity:1!important;transform:none!important}
+}

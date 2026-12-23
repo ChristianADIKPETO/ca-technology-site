@@ -31,23 +31,24 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/animations.css">
 </head>
 <body>
 <header>
   <div class="container nav">
-    <a class="brand" href="index.html" aria-label="CA Technology, accueil"><img class="brand-mark" src="assets/logo-mark.png" alt="" width="66" height="46"><span class="brand-copy"><img class="brand-word" src="assets/logo-wordmark.png" alt="CA Technology" width="204" height="18"><span class="brand-tag">Technologie • Qualité • Confiance</span></span></a>
+    <a class="brand" href="#accueil" aria-label="CA Technology, accueil"><img class="brand-mark" src="assets/logo-mark.png" alt="" width="66" height="46"><span class="brand-copy"><img class="brand-word" src="assets/logo-wordmark.png" alt="CA Technology" width="204" height="18"><span class="brand-tag">Technologie • Qualité • Confiance</span></span></a>
     <div class="header-status"><span class="open-badge" id="openBadge" aria-live="polite"><span class="dot"></span><span id="openLabel">…</span></span></div>
-    <nav class="desktop-nav" aria-label="Navigation principale"><a href="index.html" class="active">Accueil</a><a href="services.html">Services</a><a href="a-propos.html">À propos</a><a href="realisations.html">Réalisations</a><a href="conseils.html">Conseils</a><a href="contact.html">Contact</a><a class="nav-cta" href="devis.html">Devis express</a><button id="themeBtn" class="theme-btn" type="button" aria-label="Basculer thème sombre/clair" title="Mode sombre / clair"><svg class="icon" viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></button><button id="shareBtn" class="share-btn" type="button" aria-label="Partager cette page" title="Partager"><svg class="icon" viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg></button></nav>
+    <nav class="desktop-nav" aria-label="Navigation principale"><a href="#accueil" class="active">Accueil</a><a href="#services">Services</a><a href="#expert">À propos</a><a href="#realisations">Réalisations</a><a href="#conseils">Conseils</a><a href="#contact">Contact</a><button id="themeBtn" class="theme-btn" type="button" aria-label="Basculer thème sombre/clair" title="Mode sombre / clair"><svg class="icon" viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></button><button id="shareBtn" class="share-btn" type="button" aria-label="Partager cette page" title="Partager"><svg class="icon" viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg></button><a class="nav-cta" href="#demande">Devis express</a></nav>
     <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="mobileNav" aria-label="Ouvrir le menu"><svg class="icon" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
   </div>
-  <nav class="mobile-nav" id="mobileNav" aria-label="Navigation mobile"><a href="index.html" class="active">Accueil</a><a href="services.html">Services</a><a href="a-propos.html">À propos</a><a href="realisations.html">Réalisations</a><a href="conseils.html">Conseils</a><a href="contact.html">Contact</a><a href="devis.html">Devis express</a></nav>
+  <nav class="mobile-nav" id="mobileNav" aria-label="Navigation mobile"><a href="#accueil">Accueil</a><a href="#services">Services</a><a href="#expert">À propos</a><a href="#realisations">Réalisations</a><a href="#conseils">Conseils</a><a href="#contact">Contact</a><a class="nav-cta" href="#demande">Devis express</a></nav>
 </header>
 <main id="main">
 <section class="hero" id="accueil">
   <canvas id="heroCanvas" aria-hidden="true"></canvas>
   <div class="hero-fade-bottom" aria-hidden="true"></div>
   <div class="container hero-grid">
-    <div class="reveal"><span class="hero-location"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg> TOGBIN-DAHO, COTONOU – BÉNIN</span><h1>La technologie au<br>service de vos<br><span>ambitions.</span></h1><p class="hero-lead">CA TECHNOLOGY accompagne particuliers, boutiques et entreprises de Cotonou : vente de matériel, dépannage, maintenance, réseau et développement sur mesure. Une expertise locale, rapide et au juste prix.</p><div class="hero-actions"><a class="button button-primary hero-btn-white" href="devis.html">Créer mon devis express <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a><a class="button button-outline" href="services.html">Découvrir nos services</a></div><div class="hero-trust hero-trust--ref"><span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 10-10"/></svg> Devis gratuit</span><span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 10-10"/></svg> Intervention sous 24 h</span><span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 10-10"/></svg> Garantie sur les réparations</span></div></div>
+    <div class="reveal"><span class="hero-location"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg> TOGBIN-DAHO, COTONOU – BÉNIN</span><h1>La technologie au<br>service de vos<br><span>ambitions.</span></h1><p class="hero-lead">CA TECHNOLOGY accompagne particuliers, boutiques et entreprises de Cotonou : vente de matériel, dépannage, maintenance, réseau et développement sur mesure. Une expertise locale, rapide et au juste prix.</p><div class="hero-actions"><a class="button button-primary hero-btn-white" href="#demande">Créer mon devis express <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a><a class="button button-outline" href="#services">Découvrir nos services</a></div><div class="hero-trust hero-trust--ref"><span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 10-10"/></svg> Devis gratuit</span><span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 10-10"/></svg> Intervention sous 24 h</span><span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 10-10"/></svg> Garantie sur les réparations</span></div></div>
      <div class="hero-media hero-media--ref reveal"><div class="hero-tilt"><div class="hero-image-wrap hero-image-wrap--ref"><img src="assets/christian-hero.webp" srcset="assets/christian-hero-sm.webp 520w, assets/christian-hero.webp 880w" sizes="(max-width:960px) 90vw, 500px" alt="Christian ADIKPETO, technicien informatique CA Technology, en costume dans son bureau" width="880" height="1100" fetchpriority="high" decoding="async"></div></div><div class="hero-christian-card"><strong>Christian ADIKPETO</strong><span>Votre technicien à Cotonou</span></div></div></div></section>
 <div class="hero-stats-bar">
   <div class="container">
@@ -75,7 +76,7 @@
   <div class="container shop-band-grid">
     <div class="reveal">
       <p class="eyebrow">Boutique</p>
-      <h2>40 produits et 166 photos, prêts à être installés chez vous.</h2>
+      <h2>49 produits et 176 photos, prêts à être installés chez vous.</h2>
       <p>Ordinateurs, disques SSD et HDD, barrettes RAM, clés USB, hubs, câbles RJ45, souris,supports et protections : tout est photographié dans notre stock. Touchez une photo, demandez le prix sur WhatsApp, nous montons et installons si besoin.</p>
       <div class="shop-tags"><span>Ordinateurs</span><span>SSD &amp; HDD</span><span>RAM</span><span>Clés USB</span><span>Réseau RJ45</span><span>Souris &amp; tapis</span><span>Accessoires</span></div>
       <div class="pr-hero-actions" style="margin-top:24px">
@@ -86,18 +87,185 @@
     <div class="shop-thumbs reveal"><a href="catalogue.html?id=service-01#cat-cle-usb"><img src="assets/produits/cle-usb/01/cle-usb-01.jpg" alt="Clés USB" width="900" height="600" loading="lazy" decoding="async"><span>Clés USB</span></a><a href="catalogue.html?id=service-01#cat-disque-dur-ssd"><img src="assets/produits/disque-dur-ssd/02/disque-dur-ssd-01.jpg" alt="Disques SSD" width="900" height="600" loading="lazy" decoding="async"><span>Disques SSD</span></a><a href="catalogue.html?id=service-01#cat-ordinateurs"><img src="assets/produits/ordinateurs/01/ordinateurs-02.jpg" alt="Ordinateurs" width="900" height="600" loading="lazy" decoding="async"><span>Ordinateurs</span></a></div>
   </div>
 </section>
-<!-- Section services : voir sa page dediee -->
-
-<!-- Section pourquoi : voir sa page dediee -->
-
-<!-- Section expert : voir sa page dediee -->
-
-<!-- Section realisations : voir sa page dediee -->
-
-<!-- Section methode : voir sa page dediee -->
-
-<!-- Section conseils : voir sa page dediee -->
-
+<section class="section services" id="services"><div class="container"><div class="center-head reveal"><p class="eyebrow">Nos expertises</p><h2 class="section-title">8 services pour simplifier votre informatique</h2><p class="section-intro">Une prise en charge complète, du choix de votre matériel jusqu'au développement d'outils adaptés à votre activité.</p> <a class="pr-shop-link" href="catalogue.html?id=service-01">Voir la boutique →</a></div><div class="service-grid">
+    <article class="service-card reveal" data-img="assets/service-01.webp" data-title="Vente & accessoires informatiques" data-desc="Ordinateurs, périphériques et équipements sélectionnés selon votre usage et votre budget." data-price="Selon devis">
+        <div class="service-img-wrap" role="button" tabindex="0" aria-label="Voir l'image : Vente & accessoires informatiques">
+          <img src="assets/service-01.webp" alt="Vente & accessoires informatiques" width="400" height="220" loading="lazy" decoding="async">
+          <div class="service-img-overlay"><div class="service-img-zoom"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></div></div>
+        </div>
+        <div class="service-body">
+          <span class="service-num">01</span>
+          <h3>Vente &amp; accessoires informatiques</h3>
+          <p>Ordinateurs, périphériques et équipements sélectionnés selon votre usage et votre budget.</p>
+          <p class="service-price">Selon devis</p><div class="service-catalogue" style="display:none" data-catalog=\'[{"n": "PC portable HP 15\" i5/8Go/512Go", "p": "385 000 FCFA"}, {"n": "PC portable Lenovo IdeaPad 3", "p": "295 000 FCFA"}, {"n": "Imprimante HP DeskJet 2710", "p": "65 000 FCFA"}, {"n": "Pack clavier + souris sans fil", "p": "15 000 FCFA"}, {"n": "Onduleur 650VA APC", "p": "45 000 FCFA"}]\'><table style='width:100%;font-size:.82rem;border-collapse:collapse;margin-top:10px'><tbody><tr><td>PC portable HP 15&quot; i5/8Go/512Go</td><td style='text-align:right;font-weight:800;color:var(--blue)'>385 000 FCFA</td></tr><tr><td>PC portable Lenovo IdeaPad 3</td><td style='text-align:right;font-weight:800;color:var(--blue)'>295 000 FCFA</td></tr><tr><td>Imprimante HP DeskJet 2710</td><td style='text-align:right;font-weight:800;color:var(--blue)'>65 000 FCFA</td></tr><tr><td>Pack clavier + souris sans fil</td><td style='text-align:right;font-weight:800;color:var(--blue)'>15 000 FCFA</td></tr><tr><td>Onduleur 650VA APC</td><td style='text-align:right;font-weight:800;color:var(--blue)'>45 000 FCFA</td></tr></tbody></table></div>
+          <details><summary>Voir les prestations <span>+</span></summary><ul><li>Ordinateurs portables et de bureau</li><li>Imprimantes, claviers et souris</li><li>Onduleurs, câbles et consommables</li></ul></details>
+          <a href="catalogue.html?id=service-01" class="service-catalog-btn" style="text-decoration:none"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg> Voir catalogue & prix</a>
+          <button type="button" class="service-cta" data-service="Vente &amp; accessoires informatiques"><svg class="icon" viewBox="0 0 24 24"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8z"/></svg>Demander ce service</button>
+        </div>
+      </article>
+    <article class="service-card reveal" data-img="assets/service-02.webp" data-title="Installation & configuration système" data-desc="Un ordinateur prêt à l'emploi avec ses pilotes, logiciels et réglages essentiels." data-price="à partir de 5 000 FCFA">
+        <div class="service-img-wrap" role="button" tabindex="0" aria-label="Voir l'image : Installation & configuration système">
+          <img src="assets/service-02.webp" alt="Installation & configuration système" width="400" height="220" loading="lazy" decoding="async">
+          <div class="service-img-overlay"><div class="service-img-zoom"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></div></div>
+        </div>
+        <div class="service-body">
+          <span class="service-num">02</span>
+          <h3>Installation &amp; configuration système</h3>
+          <p>Un ordinateur prêt à l'emploi avec ses pilotes, logiciels et réglages essentiels.</p>
+          <p class="service-price">à partir de 5 000 FCFA</p><div class="service-catalogue" style="display:none" data-catalog=\'[{"n": "Installation Windows 11 + pilotes", "p": "5 000 FCFA"}, {"n": "Pack Office + antivirus", "p": "8 000 FCFA"}, {"n": "Configuration sauvegarde cloud", "p": "7 000 FCFA"}, {"n": "Optimisation initiale", "p": "3 000 FCFA"}]\'><table style='width:100%;font-size:.82rem;border-collapse:collapse;margin-top:10px'><tbody><tr><td>Installation Windows 11 + pilotes</td><td style='text-align:right;font-weight:800;color:var(--blue)'>5 000 FCFA</td></tr><tr><td>Pack Office + antivirus</td><td style='text-align:right;font-weight:800;color:var(--blue)'>8 000 FCFA</td></tr><tr><td>Configuration sauvegarde cloud</td><td style='text-align:right;font-weight:800;color:var(--blue)'>7 000 FCFA</td></tr><tr><td>Optimisation initiale</td><td style='text-align:right;font-weight:800;color:var(--blue)'>3 000 FCFA</td></tr></tbody></table></div>
+          <details><summary>Voir les prestations <span>+</span></summary><ul><li>Installation de Windows</li><li>Pilotes et logiciels essentiels</li><li>Comptes et sauvegardes initiales</li></ul></details>
+          <a href="catalogue.html?id=service-02" class="service-catalog-btn" style="text-decoration:none"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg> Voir catalogue & prix</a>
+          <button type="button" class="service-cta" data-service="Installation &amp; configuration système"><svg class="icon" viewBox="0 0 24 24"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8z"/></svg>Demander ce service</button>
+        </div>
+      </article>
+    <article class="service-card reveal" data-img="assets/service-03.webp" data-title="Optimisation & performances" data-desc="Nettoyage et améliorations ciblées pour retrouver rapidité et confort d'utilisation." data-price="à partir de 3 000 FCFA">
+        <div class="service-img-wrap" role="button" tabindex="0" aria-label="Voir l'image : Optimisation & performances">
+          <img src="assets/service-03.webp" alt="Optimisation & performances" width="400" height="220" loading="lazy" decoding="async">
+          <div class="service-img-overlay"><div class="service-img-zoom"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></div></div>
+        </div>
+        <div class="service-body">
+          <span class="service-num">03</span>
+          <h3>Optimisation &amp; performances</h3>
+          <p>Nettoyage et améliorations ciblées pour retrouver rapidité et confort d'utilisation.</p>
+          <p class="service-price">à partir de 3 000 FCFA</p><div class="service-catalogue" style="display:none" data-catalog=\'[{"n": "Nettoyage système complet", "p": "3 000 FCFA"}, {"n": "Optimisation démarrage", "p": "2 500 FCFA"}, {"n": "Migration SSD 256Go", "p": "45 000 FCFA"}, {"n": "Ajout RAM 8Go", "p": "28 000 FCFA"}]\'><table style='width:100%;font-size:.82rem;border-collapse:collapse;margin-top:10px'><tbody><tr><td>Nettoyage système complet</td><td style='text-align:right;font-weight:800;color:var(--blue)'>3 000 FCFA</td></tr><tr><td>Optimisation démarrage</td><td style='text-align:right;font-weight:800;color:var(--blue)'>2 500 FCFA</td></tr><tr><td>Migration SSD 256Go</td><td style='text-align:right;font-weight:800;color:var(--blue)'>45 000 FCFA</td></tr><tr><td>Ajout RAM 8Go</td><td style='text-align:right;font-weight:800;color:var(--blue)'>28 000 FCFA</td></tr></tbody></table></div>
+          <details><summary>Voir les prestations <span>+</span></summary><ul><li>Nettoyage du système</li><li>Optimisation du démarrage</li><li>Migration SSD et amélioration mémoire</li></ul></details>
+          <a href="catalogue.html?id=service-03" class="service-catalog-btn" style="text-decoration:none"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg> Voir catalogue & prix</a>
+          <button type="button" class="service-cta" data-service="Optimisation &amp; performances"><svg class="icon" viewBox="0 0 24 24"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8z"/></svg>Demander ce service</button>
+        </div>
+      </article>
+    <article class="service-card reveal" data-img="assets/service-04.webp" data-title="Assistance informatique à distance" data-desc="Résolution sécurisée des problèmes logiciels sans déplacement lorsque c'est possible." data-price="à partir de 2 000 FCFA">
+        <div class="service-img-wrap" role="button" tabindex="0" aria-label="Voir l'image : Assistance informatique à distance">
+          <img src="assets/service-04.webp" alt="Assistance informatique à distance" width="400" height="220" loading="lazy" decoding="async">
+          <div class="service-img-overlay"><div class="service-img-zoom"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></div></div>
+        </div>
+        <div class="service-body">
+          <span class="service-num">04</span>
+          <h3>Assistance informatique à distance</h3>
+          <p>Résolution sécurisée des problèmes logiciels sans déplacement lorsque c'est possible.</p>
+          <p class="service-price">à partir de 2 000 FCFA</p><div class="service-catalogue" style="display:none" data-catalog=\'[{"n": "Diagnostic à distance 30min", "p": "2 000 FCFA"}, {"n": "Dépannage logiciel", "p": "3 500 FCFA"}, {"n": "Accompagnement 1h", "p": "5 000 FCFA"}]\'><table style='width:100%;font-size:.82rem;border-collapse:collapse;margin-top:10px'><tbody><tr><td>Diagnostic à distance 30min</td><td style='text-align:right;font-weight:800;color:var(--blue)'>2 000 FCFA</td></tr><tr><td>Dépannage logiciel</td><td style='text-align:right;font-weight:800;color:var(--blue)'>3 500 FCFA</td></tr><tr><td>Accompagnement 1h</td><td style='text-align:right;font-weight:800;color:var(--blue)'>5 000 FCFA</td></tr></tbody></table></div>
+          <details><summary>Voir les prestations <span>+</span></summary><ul><li>Prise en main sécurisée</li><li>Résolution de blocages logiciels</li><li>Accompagnement pas à pas</li></ul></details>
+          <a class="service-catalog-btn" href="catalogue-04.html" style="text-decoration:none"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg> Voir catalogue & prix</a>
+          <button type="button" class="service-cta" data-service="Assistance informatique à distance"><svg class="icon" viewBox="0 0 24 24"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8z"/></svg>Demander ce service</button>
+        </div>
+      </article>
+    <article class="service-card reveal" data-img="assets/service-05.webp" data-title="Maintenance & entretien PC" data-desc="Entretien préventif pour prolonger la durée de vie de vos équipements." data-price="à partir de 3 500 FCFA">
+        <div class="service-img-wrap" role="button" tabindex="0" aria-label="Voir l'image : Maintenance & entretien PC">
+          <img src="assets/service-05.webp" alt="Maintenance & entretien PC" width="400" height="220" loading="lazy" decoding="async">
+          <div class="service-img-overlay"><div class="service-img-zoom"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></div></div>
+        </div>
+        <div class="service-body">
+          <span class="service-num">05</span>
+          <h3>Maintenance &amp; entretien PC</h3>
+          <p>Entretien préventif pour prolonger la durée de vie de vos équipements.</p>
+          <p class="service-price">à partir de 3 500 FCFA</p><div class="service-catalogue" style="display:none" data-catalog=\'[{"n": "Nettoyage matériel + pâte thermique", "p": "8 000 FCFA"}, {"n": "Maintenance trimestrielle", "p": "12 000 FCFA"}, {"n": "Contrat entreprise 5 postes / an", "p": "75 000 FCFA"}]\'><table style='width:100%;font-size:.82rem;border-collapse:collapse;margin-top:10px'><tbody><tr><td>Nettoyage matériel + pâte thermique</td><td style='text-align:right;font-weight:800;color:var(--blue)'>8 000 FCFA</td></tr><tr><td>Maintenance trimestrielle</td><td style='text-align:right;font-weight:800;color:var(--blue)'>12 000 FCFA</td></tr><tr><td>Contrat entreprise 5 postes / an</td><td style='text-align:right;font-weight:800;color:var(--blue)'>75 000 FCFA</td></tr></tbody></table></div>
+          <details><summary>Voir les prestations <span>+</span></summary><ul><li>Nettoyage matériel</li><li>Mises à jour du système</li><li>Contrôle des composants</li></ul></details>
+          <a href="catalogue.html?id=service-04" class="service-catalog-btn" style="text-decoration:none"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg> Voir catalogue & prix</a>
+          <button type="button" class="service-cta" data-service="Maintenance &amp; entretien PC"><svg class="icon" viewBox="0 0 24 24"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8z"/></svg>Demander ce service</button>
+        </div>
+      </article>
+    <article class="service-card reveal" data-img="assets/service-06.webp" data-title="Automatisation & sur mesure" data-desc="Applications, documents et outils numériques adaptés à vos processus professionnels." data-price="Sur devis">
+        <div class="service-img-wrap" role="button" tabindex="0" aria-label="Voir l'image : Automatisation & sur mesure">
+          <img src="assets/service-06.webp" alt="Automatisation & sur mesure" width="400" height="220" loading="lazy" decoding="async">
+          <div class="service-img-overlay"><div class="service-img-zoom"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></div></div>
+        </div>
+        <div class="service-body">
+          <span class="service-num">06</span>
+          <h3>Automatisation &amp; sur mesure</h3>
+          <p>Applications, documents et outils numériques adaptés à vos processus professionnels.</p>
+          <p class="service-price">Sur devis</p><div class="service-catalogue" style="display:none" data-catalog=\'[{"n": "Application gestion caisse", "p": "120 000 FCFA"}, {"n": "Automatisation Excel avancée", "p": "35 000 FCFA"}, {"n": "Générateur factures / rapports", "p": "45 000 FCFA"}]\'><table style='width:100%;font-size:.82rem;border-collapse:collapse;margin-top:10px'><tbody><tr><td>Application gestion caisse</td><td style='text-align:right;font-weight:800;color:var(--blue)'>120 000 FCFA</td></tr><tr><td>Automatisation Excel avancée</td><td style='text-align:right;font-weight:800;color:var(--blue)'>35 000 FCFA</td></tr><tr><td>Générateur factures / rapports</td><td style='text-align:right;font-weight:800;color:var(--blue)'>45 000 FCFA</td></tr></tbody></table></div>
+          <details><summary>Voir les prestations <span>+</span></summary><ul><li>Gestion, caisse et facturation</li><li>Automatisation Excel</li><li>Génération de documents et rapports</li></ul></details>
+          <a href="catalogue.html?id=service-05" class="service-catalog-btn" style="text-decoration:none"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg> Voir catalogue & prix</a>
+          <button type="button" class="service-cta" data-service="Automatisation &amp; sur mesure"><svg class="icon" viewBox="0 0 24 24"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8z"/></svg>Demander ce service</button>
+        </div>
+      </article>
+    <article class="service-card reveal" data-img="assets/service-07.webp" data-title="Diagnostic informatique complet" data-desc="Un problème identifié clairement avant toute réparation, avec options et coûts annoncés." data-price="à partir de 2 000 FCFA">
+        <div class="service-img-wrap" role="button" tabindex="0" aria-label="Voir l'image : Diagnostic informatique complet">
+          <img src="assets/service-07.webp" alt="Diagnostic informatique complet" width="400" height="220" loading="lazy" decoding="async">
+          <div class="service-img-overlay"><div class="service-img-zoom"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></div></div>
+        </div>
+        <div class="service-body">
+          <span class="service-num">07</span>
+          <h3>Diagnostic informatique complet</h3>
+          <p>Un problème identifié clairement avant toute réparation, avec options et coûts annoncés.</p>
+          <p class="service-price">à partir de 2 000 FCFA</p><div class="service-catalogue" style="display:none" data-catalog=\'[{"n": "Diagnostic complet", "p": "2 000 FCFA"}, {"n": "Rapport + devis détaillé", "p": "Inclus"}, {"n": "Test batterie / écran", "p": "2 500 FCFA"}]\'><table style='width:100%;font-size:.82rem;border-collapse:collapse;margin-top:10px'><tbody><tr><td>Diagnostic complet</td><td style='text-align:right;font-weight:800;color:var(--blue)'>2 000 FCFA</td></tr><tr><td>Rapport + devis détaillé</td><td style='text-align:right;font-weight:800;color:var(--blue)'>Inclus</td></tr><tr><td>Test batterie / écran</td><td style='text-align:right;font-weight:800;color:var(--blue)'>2 500 FCFA</td></tr></tbody></table></div>
+          <details><summary>Voir les prestations <span>+</span></summary><ul><li>Diagnostic matériel et logiciel</li><li>Rapport compréhensible</li><li>Devis avant intervention</li></ul></details>
+          <a class="service-catalog-btn" href="catalogue-07.html" style="text-decoration:none"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg> Voir catalogue & prix</a>
+          <button type="button" class="service-cta" data-service="Diagnostic informatique complet"><svg class="icon" viewBox="0 0 24 24"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8z"/></svg>Demander ce service</button>
+        </div>
+      </article>
+    <article class="service-card reveal" data-img="assets/service-08.webp" data-title="Câblage & installation réseau" data-desc="Une connexion stable pour votre maison, votre boutique ou votre bureau." data-price="Sur devis">
+        <div class="service-img-wrap" role="button" tabindex="0" aria-label="Voir l'image : Câblage & installation réseau">
+          <img src="assets/service-08.webp" alt="Câblage & installation réseau" width="400" height="220" loading="lazy" decoding="async">
+          <div class="service-img-overlay"><div class="service-img-zoom"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></div></div>
+        </div>
+        <div class="service-body">
+          <span class="service-num">08</span>
+          <h3>Câblage &amp; installation réseau</h3>
+          <p>Une connexion stable pour votre maison, votre boutique ou votre bureau.</p>
+          <p class="service-price">Sur devis</p><div class="service-catalogue" style="display:none" data-catalog=\'[{"n": "Câblage Ethernet 20m", "p": "25 000 FCFA"}, {"n": "Installation routeur + config", "p": "15 000 FCFA"}, {"n": "Optimisation Wi-Fi", "p": "10 000 FCFA"}, {"n": "Switch 8 ports", "p": "35 000 FCFA"}]\'><table style='width:100%;font-size:.82rem;border-collapse:collapse;margin-top:10px'><tbody><tr><td>Câblage Ethernet 20m</td><td style='text-align:right;font-weight:800;color:var(--blue)'>25 000 FCFA</td></tr><tr><td>Installation routeur + config</td><td style='text-align:right;font-weight:800;color:var(--blue)'>15 000 FCFA</td></tr><tr><td>Optimisation Wi-Fi</td><td style='text-align:right;font-weight:800;color:var(--blue)'>10 000 FCFA</td></tr><tr><td>Switch 8 ports</td><td style='text-align:right;font-weight:800;color:var(--blue)'>35 000 FCFA</td></tr></tbody></table></div>
+          <details><summary>Voir les prestations <span>+</span></summary><ul><li>Câblage Ethernet</li><li>Routeurs et switchs</li><li>Optimisation du Wi-Fi</li></ul></details>
+          <a href="catalogue.html?id=service-06" class="service-catalog-btn" style="text-decoration:none"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg> Voir catalogue & prix</a>
+          <button type="button" class="service-cta" data-service="Câblage &amp; installation réseau"><svg class="icon" viewBox="0 0 24 24"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8z"/></svg>Demander ce service</button>
+        </div>
+      </article>
+  </div>
+  </div></section>
+<section class="section why" id="pourquoi">
+    <div class="container">
+      <div class="center-head reveal">
+        <p class="eyebrow">Pourquoi nous choisir</p>
+        <h2 class="section-title">La différence CA Technology</h2>
+        <p class="section-intro">Ce que nos clients apprécient : un service humain, honnête et efficace.</p>
+      </div>
+      <div class="why-grid">
+        <div class="why-card reveal">
+          <div class="why-icon"><svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+          <h3>Intervention rapide</h3>
+          <p>Une panne ne peut pas attendre : écrivez-moi sur WhatsApp, je vous réponds pendant les horaires d'ouverture et je me déplace à Cotonou.</p>
+        </div>
+        <div class="why-card reveal">
+          <div class="why-icon"><svg class="icon" viewBox="0 0 24 24"><path d="M9 5H7a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2M9 5a2 2 0 0 1 4 0M9 5h6"/><path d="m9 12 2 2 4-4"/></svg></div>
+          <h3>Tarifs transparents</h3>
+          <p>Diagnostic et devis gratuits, prix annoncés avant de commencer : aucune mauvaise surprise.</p>
+        </div>
+        <div class="why-card reveal">
+          <div class="why-icon"><svg class="icon" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+          <h3>Service de proximité</h3>
+          <p>Basé à Togbin-Daho, je me déplace chez vous, à votre boutique ou bureau partout à Cotonou.</p>
+        </div>
+        <div class="why-card reveal">
+          <div class="why-icon"><svg class="icon" viewBox="0 0 24 24"><path d="M20 13c0 5-3.5 7.5-7.7 9C7.5 20.5 4 18 4 13V6l8-3 8 3z"/><path d="m9 12 2 2 4-4"/></svg></div>
+          <h3>Suivi après-intervention</h3>
+          <p>Conseils, garantie sur les réparations et disponibilité continue après chaque passage.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+<section class="section" id="expert"><div class="container expert-grid"><div class="expert-photo reveal"><img src="assets/christian-expert.webp" srcset="assets/christian-expert-sm.webp 520w, assets/christian-expert.webp 880w" sizes="(max-width:960px) 90vw, 500px" alt="Christian ADIKPETO en costume, appuyé contre un mur devant son portrait au crayon" width="880" height="1100" loading="lazy" decoding="async"></div><div class="expert-copy reveal"><p class="eyebrow">Votre technicien</p><h2 class="section-title">Christian ADIKPETO</h2><p class="role">Technicien informatique • CA Technology</p><p>Passionné par les systèmes informatiques, j'accompagne particuliers, commerces, écoles et petites entreprises de Cotonou avec une approche claire et rigoureuse.</p><p>Mon objectif : comprendre votre besoin, proposer une solution adaptée et vous laisser avec un équipement fiable, sans jargon inutile ni dépense superflue.</p><div class="values-grid">
+              <div class="value-card"><div class="value-icon"><svg class="icon" viewBox="0 0 24 24"><path d="M20 13c0 5-3.5 7.5-7.7 9C7.5 20.5 4 18 4 13V6l8-3 8 3z"/><path d="m9 12 2 2 4-4"/></svg></div><div><h3>Fiabilité</h3><p>Un travail soigné, des engagements tenus et des solutions durables.</p></div></div>
+              <div class="value-card"><div class="value-icon"><svg class="icon" viewBox="0 0 24 24"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg></div><div><h3>Réactivité</h3><p>Réponse rapide par WhatsApp ou téléphone, déplacement sans délai inutile.</p></div></div>
+              <div class="value-card"><div class="value-icon"><svg class="icon" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg></div><div><h3>Expertise locale</h3><p>Un technicien de Cotonou qui connaît le terrain : matériel disponible, budget maîtrisé.</p></div></div>
+            </div><p class="signature">Technologie • Qualité • Confiance<small>Notre engagement au quotidien</small></p></div></div></section>
+<section class="section work" id="realisations"><div class="container"><div class="reveal"><p class="eyebrow">Réalisations</p><h2 class="section-title">Des applications pensées pour les commerces et les écoles d'ici</h2><p class="section-intro">En plus de la maintenance, je développe des logiciels sur mesure. Ils fonctionnent sans connexion Internet : votre activité ne s'arrête pas quand le réseau tombe.</p></div>
+    <div class="work-grid">
+      <article class="work-card reveal"><div class="badges"><span class="badge">Sans Internet</span><span class="badge">Application de bureau</span></div><h3>Gestion de boutique</h3><p>Tenir sa boutique sans cahier ni calculatrice : produits, caisse, stock et rapports dans un seul logiciel.</p><ul><li>Caisse avec paiement mixte et remboursements</li><li>Stock, inventaires et sauvegardes</li><li>Comptes utilisateurs et rapports de vente</li></ul></article>
+      <article class="work-card reveal"><div class="badges"><span class="badge">En FCFA</span><span class="badge">Bureau &amp; web</span></div><h3>Facturation et devis</h3><p>Des factures et des devis propres, prêts à imprimer ou à envoyer, avec le suivi de ce qui est payé.</p><ul><li>Factures, devis et export PDF</li><li>Suivi des paiements Mobile Money</li><li>Clients, produits et tableau de bord</li></ul></article>
+      <article class="work-card reveal"><div class="badges"><span class="badge">Sans Internet</span><span class="badge wip">En développement</span></div><h3>Apprendre l'algorithmique</h3><p>Un logiciel pour écrire, exécuter et comprendre ses premiers algorithmes en pseudo-code français.</p><ul><li>Éditeur avec exécution pas à pas</li><li>Assistant intégré qui fonctionne en local</li><li>Pensé pour les élèves et les enseignants</li></ul></article>
+    </div>
+    <div class="work-cta reveal"><p>Un logiciel de gestion, un outil Excel ou un document à automatiser pour votre activité ? Décrivez-moi votre besoin.</p><button type="button" class="button" data-service="Automatisation &amp; développement sur mesure">Parler de mon projet</button></div>
+  </div></section>
+<section class="section process" id="methode"><div class="container"><p class="eyebrow">Notre méthode</p><h2 class="section-title">Une intervention simple, claire et maîtrisée</h2><div class="steps"><article class="step reveal"><span class="step-num">01</span><h3>Prise de contact</h3><p>Décrivez votre problème par WhatsApp ou téléphone. Nous précisons les premières vérifications utiles.</p></article><article class="step reveal"><span class="step-num">02</span><h3>Diagnostic & devis</h3><p>Le besoin est analysé et une solution vous est proposée avec un coût clair avant intervention.</p></article><article class="step reveal"><span class="step-num">03</span><h3>Intervention & vérification</h3><p>La solution est mise en œuvre, testée et expliquée pour que vous retrouviez rapidement votre activité.</p></article></div></div></section>
+<section class="section" id="conseils"><div class="container"><div class="center-head reveal"><p class="eyebrow">Conseils pratiques</p><h2 class="section-title">Six réflexes pour garder votre matériel en bonne santé</h2><p class="section-intro">Des gestes simples, sans jargon, pour éviter bien des pannes et des pertes de données.</p></div>
+    <div class="tips-grid">
+      <article class="tip reveal"><h3>Mon ordinateur est devenu lent</h3><p>Avant de conclure qu'il faut le changer :</p><ul><li>Éteignez-le complètement de temps en temps, au lieu de seulement le mettre en veille.</li><li>Gardez au moins 15 % d'espace libre sur le disque : un disque presque plein ralentit Windows.</li><li>Sur un ordinateur encore équipé d'un disque dur classique, passer à un SSD est souvent l'amélioration la plus visible.</li></ul></article>
+      <article class="tip reveal"><h3>Se protéger des coupures de courant</h3><p>Les coupures et les surtensions abîment les disques et les alimentations.</p><ul><li>Branchez l'ordinateur et la box sur un onduleur, ou au minimum sur un parasurtenseur de qualité.</li><li>Quand l'onduleur sonne, enregistrez votre travail et éteignez proprement.</li><li>Ne branchez pas d'imprimante laser ni de gros appareil sur le même onduleur que l'ordinateur.</li></ul></article>
+      <article class="tip reveal"><h3>Sauvegarder ses fichiers</h3><p>Un ordinateur peut tomber en panne sans prévenir. Le réflexe : trois copies.</p><ul><li>Gardez l'original et deux copies, sur deux supports différents.</li><li>Conservez une copie ailleurs que sur place : en ligne, ou chez un proche de confiance.</li><li>Vérifiez de temps en temps que vos fichiers sauvegardés s'ouvrent vraiment.</li></ul></article>
+      <article class="tip reveal"><h3>Repérer une arnaque par message</h3><p>WhatsApp, SMS, e-mail : les pièges se ressemblent.</p><ul><li>Méfiez-vous de tout message qui vous presse ou promet un gain à réclamer.</li><li>Ne donnez jamais un code de vérification reçu par SMS ou WhatsApp, même à un contact connu.</li><li>Activez la validation en deux étapes sur WhatsApp, Facebook et Gmail.</li></ul></article>
+      <article class="tip reveal"><h3>Améliorer un Wi-Fi lent</h3><p>Avant de changer d'abonnement, vérifiez l'installation.</p><ul><li>Placez le routeur en hauteur, au centre de la maison, loin des murs épais.</li><li>Reliez par câble Ethernet les appareils fixes, comme un PC de bureau ou une télévision.</li><li>Changez le mot de passe du Wi-Fi si des inconnus s'y connectent.</li></ul></article>
+      <article class="tip reveal"><h3>Faire durer un ordinateur portable</h3><p>La chaleur et la poussière sont ses pires ennemies.</p><ul><li>Ne l'utilisez pas sur un lit ou un coussin qui bloque l'aération.</li><li>Faites dépoussiérer les ventilateurs régulièrement, surtout en saison poussiéreuse.</li><li>Activez le mode économie d'énergie quand vous n'avez pas besoin de toute la puissance.</li></ul></article>
+    </div>
+    <div class="tips-cta reveal"><p>Un problème qui persiste malgré ces conseils ?</p><a class="button button-primary" href="https://wa.me/2290167463864?text=Bonjour%20CA%20Technology%2C%20j%E2%80%99ai%20un%20probl%C3%A8me%20informatique." target="_blank" rel="noopener"><svg class="icon" viewBox="0 0 24 24"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8z"/></svg>Décrire mon problème sur WhatsApp</a></div>
+  </div></section>
 <section class="cta-band" aria-label="Appel à l'action">
     <div class="cta-band-blob cta-band-blob-1" aria-hidden="true"></div>
     <div class="cta-band-blob cta-band-blob-2" aria-hidden="true"></div>
@@ -110,10 +278,47 @@
       </a>
     </div>
   </section>
-<!-- Section demande : voir sa page dediee -->
-
-<!-- Section kit : voir sa page dediee -->
-
+<section class="section" id="demande"><div class="container"><div class="center-head reveal"><p class="eyebrow">Devis express</p><h2 class="section-title">Obtenez votre devis en 2 minutes</h2></div><section class="section faq-contact" id="contact"><div class="container faq-contact-grid"><div class="reveal"><p class="eyebrow">Questions fréquentes</p><h2 class="section-title">Avant de nous contacter</h2><p class="section-intro">Quelques réponses utiles. Pour votre cas précis, écrivez-nous directement.</p><div class="faq-list"><details class="faq"><summary>Où intervenez-vous ? <span>+</span></summary><p>CA Technology est basé à Togbin-Daho et intervient à Cotonou et dans les environs selon la nature du besoin.</p></details><details class="faq"><summary>Pouvez-vous dépanner à distance ? <span>+</span></summary><p>Oui, de nombreux problèmes logiciels peuvent être résolus à distance de façon sécurisée, après votre accord.</p></details><details class="faq"><summary>Le devis est-il gratuit ? <span>+</span></summary><p>Oui. Le diagnostic initial permet de vous présenter la solution et son coût avant de commencer l'intervention.</p></details><details class="faq"><summary>Quels sont vos horaires ? <span>+</span></summary><p>Nous sommes ouverts du lundi au samedi, de 08h00 à 19h00, et le dimanche de 10h00 à 16h00.</p></details></div><div class="find reveal"><h3>Nous trouver</h3><address><strong>CA Technology</strong><br>Togbin-Daho, Cotonou – Bénin<br>Lundi–Samedi 08h00–19h00, Dimanche 10h00–16h00</address><p class="find-note">Pour une intervention chez vous ou dans votre entreprise, écrivez-nous d'abord sur WhatsApp.</p><div class="find-actions"><a class="button button-primary button-sm" href="https://www.google.com/maps/dir/?api=1&amp;destination=Togbin-Daho%2C%20Cotonou%2C%20B%C3%A9nin" target="_blank" rel="noopener">Itinéraire</a><a class="button button-outline button-sm" href="https://www.google.com/maps/search/?api=1&amp;query=Togbin-Daho%2C%20Cotonou%2C%20B%C3%A9nin" target="_blank" rel="noopener">Voir sur la carte</a></div></div>
+        <div class="contact-card reveal" id="devis"><div class="contact-person"><img src="assets/christian-avatar.webp" alt="Portrait de Christian ADIKPETO" width="62" height="62" loading="lazy" decoding="async"><div><strong>Christian ADIKPETO</strong><span>Technicien informatique • CA Technology</span></div></div><h3>Demander une intervention</h3><p>Complétez votre demande : elle s'ouvrira dans WhatsApp, prête à être envoyée.</p><form id="quoteForm"><div class="form-grid"><div class="field"><label for="name">Nom complet *</label><input id="name" name="name" required autocomplete="name" placeholder="Votre nom"></div><div class="field"><label for="phone">Téléphone *</label><input id="phone" name="phone" type="tel" required autocomplete="tel" placeholder="+229..."></div><div class="field full"><label for="service">Service souhaité *</label><select id="service" name="service" required><option value="" disabled selected>Choisissez un service</option><option>Vente & accessoires informatiques</option><option>Installation & configuration système</option><option value="Optimisation & performances">Optimisation & boost performances</option><option>Assistance informatique à distance</option><option>Maintenance & entretien PC</option><option value="Automatisation & sur mesure">Automatisation & développement sur mesure</option><option>Diagnostic informatique complet</option><option>Câblage & installation réseau</option><option>Autre demande</option></select></div><div class="field full"><label for="message">Votre besoin *</label><textarea id="message" name="message" required placeholder="Décrivez votre panne ou votre projet..."></textarea></div></div><button class="button button-primary" type="submit"><svg class="icon" viewBox="0 0 24 24"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8z"/></svg>Envoyer via WhatsApp</button><p class="form-note">Aucune donnée n'est stockée sur ce site.</p><div class="form-status" id="formStatus" role="status">Votre demande est prête. Ouverture de WhatsApp…</div></form></div>
+  </div></div></section>
+</div></section>
+<section class="section" id="kit" style="padding-top:32px"><div class="container">
+  <div class="center-head reveal"><p class="eyebrow">Identité visuelle</p><h2 class="section-title">Le kit CA Technology, à jour</h2><p class="section-intro">Logo exact et toutes ses déclinaisons, affiche des 8 services corrigée, carte de visite, catalogue des services et catalogue produits avec les photos : tout est recréé avec les informations actuelles — WhatsApp Business 01 67 46 38 64, catechnology01@gmail.com, ouverture le dimanche, réseaux CA Technology.</p></div>
+  <div class="kit-grid">
+    <div class="bizcard reveal" aria-label="Aperçu de la carte de visite CA Technology">
+      <img src="assets/logo-full.png" alt="Logo CA Technology" width="520" height="373" loading="lazy" decoding="async">
+      <h3>Christian ADIKPETO</h3>
+      <p>Technicien informatique — Fondateur, CA Technology</p>
+      <ul>
+        <li>Tél. : +229 01 43 52 43 57</li>
+        <li>WhatsApp Business : +229 01 67 46 38 64</li>
+        <li>catechnology01@gmail.com</li>
+        <li>Togbin-Daho, Cotonou – Bénin</li>
+        <li>Lun–Sam 08h00–19h00 • Dim 10h00–16h00</li>
+        <li>Facebook &amp; TikTok : CA Technology • Instagram : @cadikpeto</li>
+      </ul>
+    </div>
+    <div class="reveal">
+      <h3 style="font-family:Sora;color:var(--navy)">Contenu du kit (fichier ZIP)</h3>
+      <ul class="kit-list">
+        <li><svg class="icon" viewBox="0 0 24 24" width="18" height="18"><path d="m5 12 5 5 10-10"/></svg>Les logos officiels CA Technology (complet, symbole, signature)</li>
+        <li><svg class="icon" viewBox="0 0 24 24" width="18" height="18"><path d="m5 12 5 5 10-10"/></svg>Toutes les déclinaisons du logo : horizontal, empilé, symbole seul, texte seul, avec ou sans slogan, couleur, blanc, noir et monochrome bleu, fonds blanc, bleu foncé ou transparent, favicons, photos de profil et filigrane</li>
+        <li><svg class="icon" viewBox="0 0 24 24" width="18" height="18"><path d="m5 12 5 5 10-10"/></svg>L'affiche des 8 services corrigée : plein format, story/statut 1080×1920 et publication carrée 1080×1080, avec le QR WhatsApp régénéré</li>
+        <li><svg class="icon" viewBox="0 0 24 24" width="18" height="18"><path d="m5 12 5 5 10-10"/></svg>La carte de visite recto, prête à imprimer, aux nouvelles coordonnées</li>
+        <li><svg class="icon" viewBox="0 0 24 24" width="18" height="18"><path d="m5 12 5 5 10-10"/></svg>Le catalogue des 8 services, sans les prix inventés des anciens tableaux</li>
+        <li><svg class="icon" viewBox="0 0 24 24" width="18" height="18"><path d="m5 12 5 5 10-10"/></svg>Le catalogue produits complet : 49 produits et leurs 176 photos</li>
+        <li><svg class="icon" viewBox="0 0 24 24" width="18" height="18"><path d="m5 12 5 5 10-10"/></svg>Les logos officiels MTN MoMo, Moov Money et Celtiis Cash</li>
+        <li><svg class="icon" viewBox="0 0 24 24" width="18" height="18"><path d="m5 12 5 5 10-10"/></svg>Une fiche « Informations actualisées » qui récapitule tous les changements</li>
+      </ul>
+      <a class="button button-primary" href="assets/kit-ca-technology.zip" download="kit-ca-technology.zip">Télécharger le kit complet (ZIP)</a>
+    </div>
+  </div>
+<div class="affiche-grid">
+  <figure class="affiche reveal"><img src="assets/affiche-8-services-ca-technology.png" alt="Affiche CA Technology des 8 services, format plein" width="1240" height="2089" loading="lazy" decoding="async"><figcaption>Affiche 8 services — format plein</figcaption></figure>
+  <figure class="affiche reveal"><img src="assets/affiche-8-services-ca-technology-story-1080x1920.png" alt="Affiche CA Technology des 8 services pour story et statut" width="1080" height="1920" loading="lazy" decoding="async"><figcaption>Story / statut — 1080 × 1920</figcaption></figure>
+  <figure class="affiche reveal"><img src="assets/affiche-8-services-ca-technology-carre-1080x1080.png" alt="Affiche CA Technology des 8 services, format carré" width="1080" height="1080" loading="lazy" decoding="async"><figcaption>Publication carrée — 1080 × 1080</figcaption></figure>
+</div>
+</div></section>
 </main>
 <footer><div class="container"><div class="footer-grid">
   <div class="footer-brand">
@@ -160,7 +365,7 @@
   </div>
 </div><div class="footer-bottom"><p>© <span id="year"></span> CA Technology. Tous droits réservés.</p><p>ADIKPETO Christian P.S.A. — Technicien informatique</p></div></div></footer>
 
-<div class="svc-modal" id="svcModal" aria-hidden="true" role="dialog" aria-label="Aperçu service"><div class="svc-modal-box"><button class="svc-modal-close" type="button" aria-label="Fermér">×</button><img class="svc-modal-img" src="" alt=""><div class="svc-modal-body"><h2></h2><p></p><span class="svc-modal-price"></span><div class="svc-modal-catalog" style="margin-top:16px"></div><a class="button button-primary svc-modal-cta" href="devis.html" onclick="document.getElementById('svcModal').classList.remove('open');document.body.style.overflow='';">Demander ce service</a></div></div></div>
+<div class="svc-modal" id="svcModal" aria-hidden="true" role="dialog" aria-label="Aperçu service"><div class="svc-modal-box"><button class="svc-modal-close" type="button" aria-label="Fermér">×</button><img class="svc-modal-img" src="" alt=""><div class="svc-modal-body"><h2></h2><p></p><span class="svc-modal-price"></span><div class="svc-modal-catalog" style="margin-top:16px"></div><a class="button button-primary svc-modal-cta" href="#demande" onclick="document.getElementById('svcModal').classList.remove('open');document.body.style.overflow='';">Demander ce service</a></div></div></div>
 <a class="call-float" href="tel:+2290143524357" aria-label="Appeler CA Technology au +229 01 43 52 43 57" title="Appeler +229 01 43 52 43 57"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2A19.79 19.79 0 0 1 3.09 5.18 2 2 0 0 1 5.08 3h3a2 2 0 0 1 2 1.72c.13.97.37 1.93.7 2.85a2 2 0 0 1-.45 2.11L9.06 10.94a16 16 0 0 0 4 4l1.26-1.27a2 2 0 0 1 2.11-.45c.92.33 1.88.57 2.85.7A2 2 0 0 1 22 16.92z"/></svg></a>
 <a class="whatsapp-float" href="https://wa.me/2290167463864?text=Bonjour%20CA%20Technology" target="_blank" rel="noopener" aria-label="Contacter CA Technology sur WhatsApp"><svg class="icon" viewBox="0 0 24 24"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8z"/></svg></a>
 <script src="assets/site.js" defer></script>
@@ -193,8 +398,6 @@ function showForm(lines,total){var ov=overlay('<h3 style="margin:0 0 6px">📋 V
 function showPay(lines,total,name,phone,mode,addr){var op='MTN MoMo';var ov=overlay('<span class="cart-demo">DÉMONSTRATION — aucun paiement réel</span><h3 style="margin:0 0 4px">Payer par Mobile Money</h3><p style="margin:0;color:#5b6b82">Total produits : <strong>'+total+'</strong>'+(mode==='Livraison'?'<br>Frais de livraison : à confirmer sur WhatsApp':'<br>Retrait à Togbin-Daho, Cotonou')+'</p><div class="cart-ops"><button type="button" class="cart-op is-on" data-op="MTN MoMo">MTN<br>MoMo</button><button type="button" class="cart-op" data-op="Moov Money">Moov<br>Money</button><button type="button" class="cart-op" data-op="Celtiis Cash">Celtiis<br>Cash</button></div><label>Numéro Mobile Money (fictif pour la démo)</label><input type="tel" placeholder="01 XX XX XX XX" autocomplete="off"><label>Code PIN (simulé — ne saisissez jamais votre vrai PIN ici)</label><input type="password" maxlength="6" placeholder="••••" autocomplete="off"><button type="button" class="cart-pay" style="margin-top:16px">Payer '+total+' (démo)</button><button type="button" class="cart-close">Retour</button><p class="cart-note">Démonstration : aucun argent n\u2019est débité. Le paiement réel sera activé avec notre compte marchand FedaPay.</p>');ov.querySelectorAll('.cart-op').forEach(function(x){x.addEventListener('click',function(){ov.querySelectorAll('.cart-op').forEach(function(y){y.classList.remove('is-on')});x.classList.add('is-on');op=x.getAttribute('data-op')})});ov.querySelector('.cart-close').addEventListener('click',function(){ov.remove()});ov.querySelector('.cart-pay').addEventListener('click',function(){var txt='Bonjour CA Technology, je passe commande :\n'+lines.join('\n')+'\nTotal produits : '+total+'\nNom : '+name+'\nTéléphone : '+phone+'\nRéception : '+mode+(mode==='Livraison'?'\nAdresse : '+addr+'\nFrais de livraison : à confirmer':'')+'\nPaiement : '+op+' à la confirmation.';ov.querySelector('.cart-box').innerHTML='<div style="text-align:center"><div style="font-size:2.6rem;color:#0a7d3b">✔</div><h3>Paiement simulé réussi</h3><p style="color:#5b6b82">'+total+' via '+op+'<br>Aucun montant n\u2019a été débité (démonstration).</p><a class="cart-wa" target="_blank" rel="noopener" href="https://wa.me/'+WA+'?text='+encodeURIComponent(txt)+'">Envoyer ma commande sur WhatsApp</a><button type="button" class="cart-close">Fermer</button></div>';ov.querySelector('.cart-close').addEventListener('click',function(){ov.remove()})})}
 })();
 </script>
-<script>/* Produits sans prix -> WhatsApp. Logos operateurs. */
-(function(){'use strict';var WA='2290167463864';var LOGOS={'MTN MoMo':'assets/paiement/mtn-momo.png','Moov Money':'assets/paiement/moov-money.webp','Celtiis Cash':'assets/paiement/celtiis.png'};var st=document.createElement('style');st.textContent='.wa-discuss{display:block;margin-top:8px;width:100%;box-sizing:border-box;padding:10px 14px;border-radius:10px;background:#25d366;color:#07351a;font-weight:800;text-align:center;text-decoration:none;font-size:.9rem}.cart-op img{display:block;margin:0 auto 6px;height:34px;max-width:86px;object-fit:contain}';document.head.appendChild(st);function fix(){document.querySelectorAll('.pr-card').forEach(function(card){var pr=card.querySelector('.pr-card-price');var txt=pr?pr.textContent.trim():'';if(!/[0-9]/.test(txt)){var cb=card.querySelector('.cart-btn');if(cb)cb.style.display='none';if(card.querySelector('.wa-discuss'))return;var n=card.querySelector('.pr-card-name');var name=n?n.textContent.trim():'Produit CA Technology';var a=document.createElement('a');a.className='wa-discuss';a.target='_blank';a.rel='noopener';a.href='https://wa.me/'+WA+'?text='+encodeURIComponent('Bonjour CA Technology, je suis intéressé par : '+name+'. Pouvez-vous me donner les caractéristiques disponibles et le prix ?');a.textContent='💬 Discuter sur WhatsApp';(card.querySelector('.pr-card-body')||card).appendChild(a)}});document.querySelectorAll('.cart-op[data-op]').forEach(function(b){if(b.querySelector('img'))return;var src=LOGOS[b.getAttribute('data-op')];if(!src)return;var img=document.createElement('img');img.src=src;img.alt=b.getAttribute('data-op');b.insertBefore(img,b.firstChild)})}function init(){fix();var o=new MutationObserver(fix);o.observe(document.body,{childList:true,subtree:true})}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init()})();
-</script>
+<script src="assets/animations.js" defer></script>
 </body>
 </html>
