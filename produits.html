@@ -97,6 +97,7 @@ document.getElementById('btSearch').addEventListener('input',function(){
  render(q?BT_PRODUCTS.filter(function(p){return (p.name+' '+p.price).toLowerCase().includes(q)}):BT_PRODUCTS);
 });
 render(BT_PRODUCTS);
+(function(){var m=(location.hash||'').match(/produit-(\d+)/);if(m){var el=document.getElementById('produit-'+m[1]);if(el){fillImages(el);setTimeout(function(){el.scrollIntoView({behavior:'smooth',block:'start'});el.style.outline='3px solid var(--blue)'},400)}}})();
 </script>
 <footer><div class="container"><div class="footer-grid">
   <div class="footer-brand">
