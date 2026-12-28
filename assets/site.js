@@ -20,7 +20,8 @@
 
   /* ── Menu mobile ── */
   var toggle = document.getElementById('menuToggle');
-  var nav = document.getElementById('mobileNav');
+  var nav = document.getElementById('mobileNav') || document.querySelector('.mobile-nav');
+  if (nav && !nav.id) nav.id = 'mobileNav';
   if (toggle && nav) {
     toggle.addEventListener('click', function () {
       var open = nav.classList.toggle('open');
